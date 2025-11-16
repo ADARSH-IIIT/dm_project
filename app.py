@@ -120,13 +120,13 @@ if model:
                 # Result Card
                 if prediction[0] == 1:
                     st.success(
-                        f"### 🟢 SURVIVED\n**Probability: {prob_survived:.1%}**",
+                        f"###  SURVIVED\n**Probability: {prob_survived:.1%}**",
                         icon="🌟"
                     )
                     st.balloons()
                 else:
                     st.error(
-                        f"### 🔴 DID NOT SURVIVE\n**Probability: {prob_not_survived:.1%}**",
+                        f"###  DID NOT SURVIVE\n**Probability: {prob_not_survived:.1%}**",
                         icon="⚠️"
                     )
 
